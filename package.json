@@ -1,0 +1,17 @@
+{
+  "name": "khawar-portfolio",
+  "version": "1.0.0",
+  "description": "A modern React portfolio website for Khawar Hussain, focused on frontend project showcases.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {}
+}
